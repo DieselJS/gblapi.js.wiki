@@ -8,5 +8,5 @@
 ## So let's get started.
 
 * [Installation](https://github.com/DieselGaming/gblapi.js/wiki/installation)
-* [Tokens](https://github.com/DieselGaming/gblapi.js/wiki/generating-a-bot-token)
+* [Tokens](https://github.com/DieselGaming/gblapi.js/wiki/getting-a-bot-token)
 * [Examples](https://github.com/DieselGaming/gblapi.js/wiki/examples)
