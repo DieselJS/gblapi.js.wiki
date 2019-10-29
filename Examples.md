@@ -1,7 +1,7 @@
 ## Information
 All of these will require you to have the Glenn Bot List NPM package installed! Here's How:
 * Install the package: `npm i gblapi.js`
-* Define it in code using `const GBL = require('gblapi.js');`!
+* Define it in your code: `const GBL = require('gblapi.js');`
 
 ## Posting Server Count
 ```js
