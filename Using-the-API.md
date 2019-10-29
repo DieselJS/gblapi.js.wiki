@@ -8,6 +8,8 @@ You will also need a token to use these in your code! Here's how to get one:
 * Run `g!token show` to have the bot DM you the token!
 
 ## Posting Server Count
+The `updateStats` function has two arguments: the server count, and the shard count. To not include a shard count, you can just supply `0` as the second argument.
+
 ```js
 const GBL = require('gblapi.js'); // Require the package
 const Glenn = new GBL('client id', 'your token');
@@ -18,7 +20,7 @@ const client = new Discord.Client();
 Glenn.updateStats(server_count, shard_count);
 ```
 
-## Get bot stats
+## Get Bot Statistics
 ```js
 const GBL = require('gblapi.js'); // Require the package
 const Glenn = new GBL('client id', 'your token');
