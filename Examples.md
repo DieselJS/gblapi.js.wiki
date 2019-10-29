@@ -1,5 +1,4 @@
-# Examples
-### Here is all of the ways the Glenn Bot List API can be used!
+#### Here is all of the ways the Glenn Bot List API can be used!
 
 ## Posting Server Count
 Assuming it's installed;
