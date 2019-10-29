@@ -3,21 +3,25 @@ All of these will require you to have the Glenn Bot List NPM package installed! 
 * Install the package: `npm i gblapi.js`
 * Define it in your code: `const GBL = require('gblapi.js');`
 
+You will also need a token to use these in your code! Here's how to get one:
+* Run `g!token generate @bot` in the discord server
+* Run `g!token show` to have the bot DM you the token!
+
 ## Posting Server Count
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('635573507056730142', 'XA-a2ee0f0215204efaaa987bda2c16e4ae');
+const Glenn = new GBL('client id', 'your token');
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
 
-Glenn.updateStats(client.guilds.size, 0);
+Glenn.updateStats(server_count, shard_count);
 ```
 
 ## Get bot stats
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('635573507056730142', 'XA-a2ee0f0215204efaaa987bda2c16e4ae');
+const Glenn = new GBL('client id', 'your token');
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
@@ -28,7 +32,7 @@ Glenn.getBot().then((data) => console.log(data)); // Get bot stats on the ID we 
 ## Get user profile
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('635573507056730142', 'XA-a2ee0f0215204efaaa987bda2c16e4ae');
+const Glenn = new GBL('client id', 'your token');
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
@@ -39,7 +43,7 @@ Glenn.getBot('414713250832449536').then((data) => console.log(data));
 ## Has Voted?
 ```js
 const GBL = require('gblapi.js') // Require the package
-const Glenn = new GBL("client id", "token")
+const Glenn = new GBL('client id', 'your token');
 
 Glenn.hasVoted(message.author.id).then((voted) => {
   if(voted) {
