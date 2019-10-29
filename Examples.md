@@ -32,7 +32,14 @@ const client = new Discord.Client();
 Glenn.getBot('414713250832449536').then((data) => console.log(data));
 ```
 
-# Get votes
+# Has Voted?
 ```js
-// COMING SOON
+const GBL = require('gblapi.js') // Require the package
+const Glenn = new GBL("client id", "token")
+
+Glenn.hasVoted(message.author.id).then((voted) => {
+  if(voted) {
+    console.log("User has voted!")
+  }
+});
 ```
