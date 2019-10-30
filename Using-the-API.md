@@ -5,10 +5,10 @@ All of these will require you to have the Glenn Bot List NPM package installed! 
 
 You will also need a token to use these in your code! Here's how to get one:
 * Run `g!token generate @bot` in the discord server
-* Run `g!token show` to have the bot DM you the token!
+* Run `g!token show @bot` to have the bot DM you the token!
 
 ## Posting Server Count
-The `updateStats` function has two arguments: the server count, and the shard count. To not include a shard count, you can just supply `0` as the second argument.
+The `updateStats` function has two arguments: the server count, and the shard count. You do not need to specify a shard count. It defaults to 0.
 
 ```js
 const GBL = require('gblapi.js'); // Require the package
