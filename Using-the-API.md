@@ -29,7 +29,7 @@ Getting bot statistics on your bot can be important for learning about how it do
 * `library`: The Bot Code Library (discord.js, discord.py, etc.)
 * `monthly_upvotes`: Upvote Count (in the current month)
 * `all_time_upvotes`: Total Upvotes (all time)
-* `website`: Bot Website
+* `website`: Bot Website or `None`
 * `github`: Bot Github Link or `None`
 * `short_desc`: Bot Short Description
 * `support_server`: Support Server Link
