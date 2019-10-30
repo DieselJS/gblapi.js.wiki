@@ -22,27 +22,27 @@ Glenn.updateStats(server_count, shard_count);
 
 ## Get Bot Statistics
 Getting bot statistics on your bot can be important for learning about how it does on GBL! Using this command can get you some vote statistics, and other important information. Here is what it supplies:
-* `id`: Bot Client ID
-* `name`: Bot Name
-* `owner`: Bot Owner User ID
-* `owners`: Other Bot Owners (Array w/ids)
-* `library`: The Bot Code Library (discord.js, discord.py, etc.)
-* `monthly_upvotes`: Upvote Count (in the current month)
-* `all_time_upvotes`: Total Upvotes (all time)
-* `website`: Bot Website or `None`
-* `github`: Bot Github Link or `None`
-* `short_desc`: Bot Short Description
-* `support_server`: Support Server Link
-* `prefix`: Bot Prefix
-* `verified`: Bot Is Verified? `true/false`
-* `trusted`: Bot Is Trusted? `true/false`
-* `vanity_url`: Bot Vanity URL
+* `id`: Bot client ID
+* `name`: Bot name
+* `owner`: Bot owner user ID
+* `owners`: Other bot owners (array w/IDs)
+* `library`: The bot code library (discord.js, discord.py, etc.)
+* `monthly_upvotes`: Upvote count (in the current month)
+* `all_time_upvotes`: Total upvotes (all time)
+* `website`: Bot website or `None`
+* `github`: Bot Github link or `None`
+* `short_desc`: Bot short description
+* `support_server`: Support server link
+* `prefix`: Bot prefix
+* `verified`: Bot is verified? `true/false`
+* `trusted`: Bot is trusted? `true/false`
+* `vanity_url`: Bot vanity URL
 * `featured`: Bot is featured? `true/false`
-* `invite`: Bot Invite
-* `server_count`: Bot Server Count
-* `shard_count`: Bot Shard Count
-* `tags`: Website Tags (array)
-* `votes`: All bot votes: `[{"timestamp":vote_timestamp,"id":"vote_user_id"}]`
+* `invite`: Bot invite
+* `server_count`: Bot server count
+* `shard_count`: Bot shard count
+* `tags`: Website tags (array)
+* `votes`: All current bot votes (voted within 12 hours): `[{"timestamp":vote_timestamp,"id":"vote_user_id"}]`
 * `rates`: All bot ratings: `[{"rate":1-5,"id":"rate_user_id"}]`
 
 ```js
@@ -72,8 +72,8 @@ const GBL = require('gblapi.js') // Require the package
 const Glenn = new GBL('client id', 'your token');
 
 Glenn.hasVoted(message.author.id).then((voted) => {
-  if(voted) {
-    console.log("User has voted!")
+  if (voted) {
+    console.log("User has voted!");
   }
 });
 ```
