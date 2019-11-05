@@ -5,7 +5,6 @@
 We are going to be going over installation, tokens, fetching bot/user-profiles and posting server counts to Glenn Bot List's API.
 
 ## Using the API
-## Information
 All of these will require you to have the Glenn Bot List NPM package installed! Here's How:
 * Install the package: `npm i gblapi.js`
 * Define it in your code: `const GBL = require('gblapi.js');`
