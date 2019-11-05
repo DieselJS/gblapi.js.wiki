@@ -1,1 +1,3 @@
-**Contributors:** @Codingpro & @DieselGaming
+**Contributors:**
+Codingpro
+DieselGaming
