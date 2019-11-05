@@ -1,6 +1,6 @@
 # Welcome to the Glenn Bot List Wiki!
 
-## Here is some basic documentation on our API wrapper:
+#### Here is some basic documentation on our API wrapper:
 
 We are going to be going over installation, tokens, fetching bot/user-profiles and posting server counts to Glenn Bot List's API.
 
