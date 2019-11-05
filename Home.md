@@ -62,6 +62,8 @@ Glenn.getBot().then((data) => console.log(data)); // Get bot stats on your bot, 
 ```
 
 ## Get user profile
+This may not be the most important feature of our API, but it can be useful to learn more about your users or get their profiles on Glenn Bot List. In the example below, the data variable will include all of the user data in a JSON structure.
+
 ```js
 const GBL = require('gblapi.js'); // Require the package
 const Glenn = new GBL('client id', 'your token');
@@ -73,6 +75,8 @@ Glenn.getBot('414713250832449536').then((data) => console.log(data));
 ```
 
 ## Has Voted?
+If you are sending users to our bot list to vote for your bot, and want to make sure they voted to use a certain feature, then this is how you can use our API to do so! In the code below, the `voted` variable will return `true/false`, based on if the user has voted for your bot.
+
 ```js
 const GBL = require('gblapi.js') // Require the package
 const Glenn = new GBL('client id', 'your token');
@@ -83,9 +87,3 @@ Glenn.hasVoted(message.author.id).then((voted) => {
   }
 });
 ```
-
-## So let's get started!
-
-* [Installation](https://github.com/DieselGaming/gblapi.js/wiki/installation)
-* [Tokens](https://github.com/DieselGaming/gblapi.js/wiki/getting-a-bot-token)
-* [Examples](https://github.com/DieselGaming/gblapi.js/wiki/examples)
