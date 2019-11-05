@@ -26,6 +26,20 @@ const client = new Discord.Client();
 Glenn.updateStats(server_count, shard_count);
 ```
 
+## Check Votes
+If you are sending users to our bot list to vote for your bot, and want to make sure they voted to use a certain feature, then this is how you can use our API to do so! In the code below, the `voted` variable will return `true/false`, based on if the user has voted for your bot.
+
+```js
+const GBL = require('gblapi.js') // Require the package
+const Glenn = new GBL('client id', 'your token');
+
+Glenn.hasVoted(message.author.id).then((voted) => {
+  if (voted) {
+    console.log("User has voted!");
+  }
+});
+```
+
 ## Get Bot Statistics
 Getting bot statistics on your bot can be important for learning about how it does on GBL! Using this command can get you some vote statistics, and other important information. Here is what it supplies:
 * `id`: Bot client ID
@@ -72,18 +86,4 @@ const Discord = require('discord.js');
 const client = new Discord.Client();
 
 Glenn.getBot('414713250832449536').then((data) => console.log(data));
-```
-
-## Has Voted?
-If you are sending users to our bot list to vote for your bot, and want to make sure they voted to use a certain feature, then this is how you can use our API to do so! In the code below, the `voted` variable will return `true/false`, based on if the user has voted for your bot.
-
-```js
-const GBL = require('gblapi.js') // Require the package
-const Glenn = new GBL('client id', 'your token');
-
-Glenn.hasVoted(message.author.id).then((voted) => {
-  if (voted) {
-    console.log("User has voted!");
-  }
-});
 ```
