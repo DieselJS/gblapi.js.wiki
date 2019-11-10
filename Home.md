@@ -16,6 +16,7 @@ You will also need a token to use these in your code! Here's how to get one:
 ## Posting Server Count
 The `updateStats` function has two arguments: the server count, and the shard count. You do not need to specify a shard count. It defaults to 0.
 
+#### On Start
 ```js
 const GBL = require('gblapi.js'); // Require the package
 const Glenn = new GBL('client id', 'your token');
@@ -24,6 +25,19 @@ const Discord = require('discord.js');
 const client = new Discord.Client();
 
 Glenn.updateStats(server_count, shard_count);
+```
+
+#### Every 15 Minutes
+```js
+const Discord = require('discord.js');
+const bot = new Discord.Client();
+
+const GBL = require('gblapi.js');
+const Glenn = new GBL('client id', 'your token'); // Bot ID and GBL Token
+
+setInterval(() => {
+    Glenn.updateStats(bot.guilds.size);
+}, 15 * 60000) // Sends stats every 15 minutes
 ```
 
 ## Check Votes
