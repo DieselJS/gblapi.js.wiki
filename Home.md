@@ -39,6 +39,19 @@ setInterval(() => {
     Glenn.updateStats(bot.guilds.size);
 }, 15 * 60000) // Sends stats every 15 minutes
 ```
+## Vote Webhook
+If you would like to use a webhook to get notified when someone votes, you can use our webhook!
+
+#### Creating A Webhook:
+```js
+const Glenn = new GBL('client id', 'your token', {webhookPort: 3001, webhookPath: "/GBLWebhook", webhookAuth: "Really Secure Password"}); // Use our bot's user id and GBL Auth Token
+```
+
+#### Using The Webhook:
+```js
+Glenn.webhook.on("vote", vote => console.log(vote)) // Will send you the user that voted when the vote is recived.
+Glenn.webhook.on("ready", console.log) // Will console log when the webhook is online and ready to use!
+```
 
 ## Check Votes
 If you are sending users to our bot list to vote for your bot, and want to make sure they voted to use a certain feature, then this is how you can use our API to do so! In the code below, the `voted` variable will return `true/false`, based on if the user has voted for your bot.
