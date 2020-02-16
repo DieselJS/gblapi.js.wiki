@@ -78,11 +78,11 @@ Getting bot statistics on your bot can be important for learning about how it do
 * `all_time_upvotes`: Total upvotes (all time)
 * `website`: Bot website or `""`
 * `github`: Bot Github link or `""`
-* `short_desc`: Bot short description
+* `short_description`: Bot short description
 * `support_server`: Support server link
 * `prefix`: Bot prefix
-* `verified`: Bot is verified? `true/false`
-* `trusted`: Bot is trusted? `true/false`
+* `certified`: Bot is certified? `true/false`
+* `partnered`: Bot is partnered? `true/false`
 * `vanity_url`: Bot vanity URL
 * `featured`: Bot is featured? `true/false`
 * `invite`: Bot invite
