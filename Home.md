@@ -71,7 +71,7 @@ Glenn.hasVoted(message.author.id).then((voted) => {
 Getting bot statistics on your bot can be important for learning about how it does on GBL! Using this command can get you some vote statistics, and other important information. Here is what it supplies:
 * `id`: Bot client ID
 * `name`: Bot name
-* `owner`: Bot owner user ID
+* `main_owner`: Bot owner user ID
 * `owners`: Other bot owners (array w/IDs)
 * `library`: The bot code library (discord.js, discord.py, etc.)
 * `monthly_upvotes`: Upvote count (in the current month)
