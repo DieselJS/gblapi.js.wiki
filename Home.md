@@ -19,7 +19,7 @@ The `updateStats` function has two arguments: the server count, and the shard co
 #### On Start
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('client id', 'your token');
+const Glenn = new GBL('client id', 'your token', false);
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
@@ -33,7 +33,7 @@ const Discord = require('discord.js');
 const bot = new Discord.Client();
 
 const GBL = require('gblapi.js');
-const Glenn = new GBL('client id', 'your token'); // Bot ID and GBL Token
+const Glenn = new GBL('client id', 'your token', false); // Bot ID and GBL Token
 
 setInterval(() => {
     Glenn.updateStats(bot.guilds.size);
@@ -44,7 +44,7 @@ If you would like to use a webhook to get notified when someone votes, you can u
 
 #### Creating A Webhook:
 ```js
-const Glenn = new GBL('client id', 'your token', {webhookPort: 3001, webhookPath: "/GBLWebhook", webhookAuth: "Really Secure Password"}); // Use our bot's user id and GBL Auth Token
+const Glenn = new GBL('client id', 'your token', false, {webhookPort: 3001, webhookPath: "/GBLWebhook", webhookAuth: "Really Secure Password"}); // Use our bot's user id and GBL Auth Token
 ```
 
 #### Using The Webhook:
@@ -58,7 +58,7 @@ If you are sending users to our bot list to vote for your bot, and want to make 
 
 ```js
 const GBL = require('gblapi.js') // Require the package
-const Glenn = new GBL('client id', 'your token');
+const Glenn = new GBL('client id', 'your token', false);
 
 Glenn.hasVoted(message.author.id).then((voted) => {
   if (voted) {
@@ -94,7 +94,7 @@ Getting bot statistics on your bot can be important for learning about how it do
 
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('client id', 'your token');
+const Glenn = new GBL('client id', 'your token', false);
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
@@ -107,7 +107,7 @@ This may not be the most important feature of our API, but it can be useful to l
 
 ```js
 const GBL = require('gblapi.js'); // Require the package
-const Glenn = new GBL('client id', 'your token');
+const Glenn = new GBL('client id', 'your token', false);
 
 const Discord = require('discord.js');
 const client = new Discord.Client();
